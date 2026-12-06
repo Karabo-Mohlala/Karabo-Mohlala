@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi there, I'm Karbo👋
+BCom Information and Technology Student/ Workshop Manager/ Data Capturer/ Aspiring Software Developer
 <!--
 **Karabo-Mohlala/Karabo-Mohlala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
